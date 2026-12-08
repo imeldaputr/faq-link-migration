@@ -48,3 +48,5 @@ automatically opens the FAQ element with `id="question-one"`.
 - Standard HTML `<details>` elements.
 - Unique IDs for FAQ questions.
 - JavaScript enabled in the browser.
+
+test
